@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import { getSurveyById } from "@/lib/storage";
 import type { FeedbackSurvey } from "@/lib/data";
-import { SurveyForm } from "../survey-form";
+import { SurveyForm } from "../../survey-form";
 
 export default function EditSurveyPage() {
     const params = useParams();
