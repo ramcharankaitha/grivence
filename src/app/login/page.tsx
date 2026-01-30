@@ -55,7 +55,7 @@ function setCookie(name: string, value: string, days: number) {
 
 export default function LoginPage() {
   const [isClient, setIsClient] = useState(false);
-  const [branding, setBranding] = useState({ name: 'Project', footerText: '' });
+  const [branding, setBranding] = useState({ name: 'NetLink', footerText: '' });
   const [allUsers, setAllUsers] = useState<UserType[]>([]);
   const [selectedUser, setSelectedUser] = useState<UserType | null>(null);
   const [isPopoverOpen, setIsPopoverOpen] = useState(false);
